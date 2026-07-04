@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reporte Semanal de Automatizaciones · 4 de julio de 2026 · Fundación ROFÉ</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; background: #EDF1F7; }
+  body { font-family: 'Jost', 'Century Gothic', 'Gilroy', sans-serif; -webkit-font-smoothing: antialiased; color: #1A2535; }
+  @page { size: A4; margin: 12mm; }
+  .wrap { width: 100%; display: flex; justify-content: center; padding: 36px 20px; }
+  .report-sheet { width: 960px; max-width: 100%; background: #FFFFFF; box-shadow: 0 10px 40px rgba(26,37,53,0.10); border: 1px solid #DDE4ED; }
+  .sec { padding: 8px 52px 30px; }
+  .sec-head { display: flex; align-items: center; gap: 11px; margin-bottom: 18px; }
+  .sec-num { font-size: 12px; font-weight: 700; color: #FFFFFF; background: #406C9E; width: 24px; height: 24px; border-radius: 6px; display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0; }
+  .sec-title { margin: 0; font-size: 14px; letter-spacing: 1.2px; text-transform: uppercase; font-weight: 600; color: #1A2535; }
+  .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+  .grid-5 { display: grid; grid-template-columns: repeat(5, 1fr); gap: 14px; }
+  .pcard { background: #FFFFFF; border: 1px solid #DDE4ED; border-radius: 6px; padding: 22px 24px; }
+  .pcard h3 { margin: 0 0 9px; font-size: 17px; font-weight: 600; color: #1A2535; }
+  .pcard p { margin: 0 0 14px; font-size: 14px; line-height: 1.55; color: #5A6B80; }
+  .pcard .foot { font-size: 13px; color: #2A3A4F; line-height: 1.5; border-top: 1px solid #EDF1F7; padding-top: 12px; }
+  .tag { font-size: 10px; font-weight: 700; letter-spacing: 1px; text-transform: uppercase; padding: 4px 9px; border-radius: 4px; }
+  .kpi { background: #F4F7FB; border: 1px solid #DDE4ED; border-radius: 6px; padding: 20px 16px; text-align: center; }
+  .kpi .n { font-size: 34px; font-weight: 700; letter-spacing: -1px; line-height: 1; }
+  .kpi .l { font-size: 12px; color: #5A6B80; margin-top: 9px; line-height: 1.35; }
+  .rm-item { display: flex; gap: 16px; align-items: flex-start; background: #F4F7FB; border: 1px solid #DDE4ED; border-radius: 6px; padding: 18px 22px; }
+  .rm-item + .rm-item { margin-top: 12px; }
+  .rm-badge { flex-shrink: 0; font-size: 11px; font-weight: 700; letter-spacing: .6px; text-transform: uppercase; padding: 6px 11px; border-radius: 999px; white-space: nowrap; }
+  .rm-item h3 { margin: 0 0 5px; font-size: 15.5px; font-weight: 600; color: #1A2535; }
+  .rm-item p { margin: 0; font-size: 13.5px; line-height: 1.55; color: #5A6B80; }
+  .pill { display: inline-flex; align-items: center; gap: 8px; font-size: 14px; font-weight: 500; color: #1A2535; background: #FFFFFF; border: 1px solid #DDE4ED; border-radius: 999px; padding: 9px 17px; }
+  .dot { width: 8px; height: 8px; border-radius: 50%; display: inline-block; }
+  .new { font-size: 9px; font-weight: 700; letter-spacing: .8px; color: #6EA050; background: rgba(110,160,80,0.14); padding: 2px 6px; border-radius: 4px; margin-left: 2px; }
+  @media print {
+    html, body { background: #FFFFFF; }
+    .report-sheet { box-shadow: none !important; margin: 0 !important; width: 100% !important; border: none !important; }
+    .pcard, .kpi, .rm-item { break-inside: avoid; }
+  }
+  @media (max-width: 720px) {
+    .sec { padding: 8px 24px 26px; }
+    .grid-2 { grid-template-columns: 1fr; }
+    .grid-5 { grid-template-columns: 1fr 1fr; }
+    .header { flex-direction: column; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="report-sheet">
+
+    <!-- HEADER -->
+    <div class="header" style="padding: 40px 52px 30px; border-bottom: 1px solid #DDE4ED; display: flex; align-items: flex-start; justify-content: space-between; gap: 24px;">
+      <div>
+        <div style="display: inline-flex; align-items: center; gap: 9px; padding: 5px 13px; border: 1px solid #DDE4ED; border-radius: 999px; background: #F4F7FB; margin-bottom: 18px;">
+          <span style="width: 7px; height: 7px; border-radius: 50%; background: #6EA050; display: inline-block;"></span>
+          <span style="font-size: 11px; letter-spacing: 1.4px; text-transform: uppercase; font-weight: 600; color: #406C9E;">Reporte Semanal</span>
+        </div>
+        <h1 style="margin: 0 0 8px; font-size: 30px; font-weight: 700; letter-spacing: -0.4px; line-height: 1.12; color: #1A2535;">Reporte Semanal de Automatizaciones</h1>
+        <p style="margin: 0; font-size: 15px; color: #5A6B80; font-weight: 400;">Semana del 30 de junio al 4 de julio · 4 de julio de 2026</p>
+      </div>
+      <div style="display: flex; align-items: center; gap: 16px; flex-shrink: 0; padding-top: 2px;">
+        <div style="text-align: right;">
+          <div style="font-size: 16px; font-weight: 700; color: #406C9E; letter-spacing: -0.2px;">Fundación ROFÉ</div>
+          <div style="font-size: 15px; font-weight: 500; margin-top: 2px;">Jóvenes crea<span style="color: #D1793F; font-weight: 700;">TI</span>vos</div>
+        </div>
+        <img src="img/logo_rofe_aplicacion2.png" alt="Fundación ROFÉ" style="height: 52px; width: auto;">
+      </div>
+    </div>
+
+    <!-- SECTION 1 — EXECUTIVE SUMMARY -->
+    <div style="padding: 34px 52px 30px;">
+      <div class="sec-head" style="margin-bottom: 16px;">
+        <span class="sec-num">1</span>
+        <h2 class="sec-title">De qué se trató la semana</h2>
+      </div>
+      <div style="background: #F4F7FB; border: 1px solid #DDE4ED; border-left: 4px solid #406C9E; border-radius: 4px; padding: 22px 26px;">
+        <p style="margin: 0; font-size: 17px; line-height: 1.62; color: #2A3A4F; font-weight: 400; text-wrap: pretty;">Con la <strong style="font-weight: 600; color: #1A2535;">base de datos de Q10 ya en producción</strong>, el foco pasó de <em>construir la base</em> a <strong style="font-weight: 600; color: #1A2535;">escalar hacia procesos internos y externos</strong>. En la semana entraron en operación tres piezas nuevas: <strong style="font-weight: 600; color: #1A2535;">asistencia automática de clases en Zoom</strong>, un <strong style="font-weight: 600; color: #1A2535;">panel público de retirados</strong> y un <strong style="font-weight: 600; color: #1A2535;">pseudonimizador</strong> que habilita usar IA con datos reales sin exponer información de las participantes — cumpliendo la primera meta crítica del roadmap y dejando lista la integración con Zoom.</p>
+      </div>
+    </div>
+
+    <!-- SECTION 2 — ACHIEVEMENTS -->
+    <div class="sec" style="padding-top: 8px;">
+      <div class="sec-head">
+        <span class="sec-num">2</span>
+        <h2 class="sec-title">Logros de la semana</h2>
+      </div>
+      <div class="grid-2">
+
+        <div class="pcard" style="border-top: 4px solid #406C9E;">
+          <div style="margin-bottom: 12px;"><span class="tag" style="color: #406C9E; background: rgba(64,108,158,0.10);">Zoom</span></div>
+          <h3>Asistencia automática en Zoom</h3>
+          <p>Al terminar cada clase, Zoom avisa al sistema y este toma la asistencia solo: registra a cada participante en Google Sheets con su porcentaje de permanencia y tres puntos de control durante la sesión.</p>
+          <div class="foot">Cubre las <strong style="font-weight: 600;">2 salas</strong> de clases y <strong style="font-weight: 600;">corrobora</strong> a cada asistente contra la matrícula real de Q10.</div>
+        </div>
+
+        <div class="pcard" style="border-top: 4px solid #6EA050;">
+          <div style="margin-bottom: 12px;"><span class="tag" style="color: #6EA050; background: rgba(110,160,80,0.12);">Datos</span></div>
+          <h3>Panel público de retirados</h3>
+          <p>Nueva etapa del pipeline de Q10: extrae el reporte de estudiantes cancelados y publica un panel web agregado por tipo, causa, programa y mes — sin datos personales.</p>
+          <div class="foot"><strong style="font-weight: 600;">353</strong> retirados analizados (318 cancelados) · coherencia <strong style="font-weight: 600;">55/55</strong> verificada contra Q10.</div>
+        </div>
+
+        <div class="pcard" style="border-top: 4px solid #EEC935;">
+          <div style="margin-bottom: 12px;"><span class="tag" style="color: #B08D00; background: rgba(238,201,53,0.18);">Privacidad · IA</span></div>
+          <h3>Pseudonimizador de datos para IA</h3>
+          <p>Herramienta web que reemplaza los datos personales de las participantes por seudónimos, para poder usar modelos de IA sobre datos reales sin exponer información confidencial.</p>
+          <div class="foot">Procesa <strong style="font-weight: 600;">22 MB / 44 pestañas</strong> en el navegador (Web Worker), sin subir nada a ningún servidor.</div>
+        </div>
+
+        <div class="pcard" style="border-top: 4px solid #D1793F;">
+          <div style="margin-bottom: 12px;"><span class="tag" style="color: #D1793F; background: rgba(209,121,63,0.12);">En diseño</span></div>
+          <h3>Pipeline Grabaciones Zoom → YouTube</h3>
+          <p>Siguiente automatización ya documentada y validada como viable: al terminar una grabación en la nube, subirla sola al canal de YouTube de la Fundación.</p>
+          <div class="foot">Reutiliza la <strong style="font-weight: 600;">misma integración de Zoom</strong> construida esta semana. Lista para implementar.</div>
+        </div>
+
+      </div>
+    </div>
+
+    <!-- SECTION 3 — KPIs -->
+    <div class="sec">
+      <div class="sec-head">
+        <span class="sec-num">3</span>
+        <h2 class="sec-title">Números clave</h2>
+      </div>
+      <div class="grid-5">
+        <div class="kpi" style="border-top: 3px solid #406C9E;">
+          <div class="n" style="color: #406C9E;">1</div>
+          <div class="l">meta crítica del roadmap cumplida</div>
+        </div>
+        <div class="kpi" style="border-top: 3px solid #6EA050;">
+          <div class="n" style="color: #6EA050;">3</div>
+          <div class="l">iniciativas Zoom desbloqueadas</div>
+        </div>
+        <div class="kpi" style="border-top: 3px solid #D1793F;">
+          <div class="n" style="color: #D1793F;">353</div>
+          <div class="l">retirados analizados</div>
+        </div>
+        <div class="kpi" style="border-top: 3px solid #EEC935;">
+          <div class="n" style="color: #B08D00;">2</div>
+          <div class="l">salas Zoom con asistencia automática</div>
+        </div>
+        <div class="kpi" style="border-top: 3px solid #C12D4C;">
+          <div class="n" style="color: #C12D4C;">0</div>
+          <div class="l">datos personales expuestos</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- SECTION 4 — ROADMAP -->
+    <div class="sec">
+      <div class="sec-head">
+        <span class="sec-num">4</span>
+        <h2 class="sec-title">Metas del roadmap superadas</h2>
+      </div>
+
+      <div class="rm-item">
+        <span class="rm-badge" style="color: #6EA050; background: rgba(110,160,80,0.14); border: 1px solid rgba(110,160,80,0.35);">✓ Cumplida</span>
+        <div>
+          <h3>11 · Script de encriptamiento de datos para IA <span style="color:#B08D00; font-weight:600;">— Crítica · Fase 1</span></h3>
+          <p>Cumplida con el <strong>Pseudonimizador</strong>. Era una de las tres tareas críticas del roadmap: habilita utilizar IA con datos reales del proyecto sin exponer información confidencial de las participantes, desbloqueando múltiples casos de uso posteriores.</p>
+        </div>
+      </div>
+
+      <div class="rm-item">
+        <span class="rm-badge" style="color: #406C9E; background: rgba(64,108,158,0.12); border: 1px solid rgba(64,108,158,0.35);">◐ Desbloqueada</span>
+        <div>
+          <h3>02 · Automatización de Zoom <span style="color:#5A6B80; font-weight:600;">— Fase 2 · base común de 07 y 10</span></h3>
+          <p>La asistencia automática dejó lista la <strong>integración con Zoom</strong> (conexión segura por OAuth, avisos automáticos de fin de reunión y túnel de exposición). Esa base es compartida por tres iniciativas del roadmap — agendamiento (02), Zoom→YouTube (07) y apertura de salas del Panel Mujeres (10) — que quedan habilitadas para avanzar.</p>
+        </div>
+      </div>
+
+      <div class="rm-item">
+        <span class="rm-badge" style="color: #D1793F; background: rgba(209,121,63,0.12); border: 1px solid rgba(209,121,63,0.35);">◔ Diseñada</span>
+        <div>
+          <h3>07 · Pipeline Zoom → YouTube → Website <span style="color:#5A6B80; font-weight:600;">— Fase 3</span></h3>
+          <p>Documentada y validada como técnicamente viable, reutilizando la app de Zoom ya construida. Adelanta trabajo de Fase 3 y queda lista para implementar en cuanto se prioricen los pasos de publicación.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- SECTION 5 — TECH -->
+    <div class="sec">
+      <div class="sec-head">
+        <span class="sec-num">5</span>
+        <h2 class="sec-title">Tecnologías usadas</h2>
+      </div>
+      <div style="display: flex; flex-wrap: wrap; gap: 11px;">
+        <span class="pill"><span class="dot" style="background:#406C9E;"></span>Zoom API <span class="new">Nuevo</span></span>
+        <span class="pill"><span class="dot" style="background:#D1793F;"></span>Zoom Webhooks (OAuth S2S) <span class="new">Nuevo</span></span>
+        <span class="pill"><span class="dot" style="background:#6EA050;"></span>Web Workers <span class="new">Nuevo</span></span>
+        <span class="pill"><span class="dot" style="background:#406C9E;"></span>Python</span>
+        <span class="pill"><span class="dot" style="background:#D1793F;"></span>n8n</span>
+        <span class="pill"><span class="dot" style="background:#6EA050;"></span>Google Sheets API</span>
+        <span class="pill"><span class="dot" style="background:#EEC935;"></span>Cloudflare Tunnel</span>
+        <span class="pill"><span class="dot" style="background:#C12D4C;"></span>GitHub Pages</span>
+      </div>
+    </div>
+
+    <!-- FOOTER -->
+    <div style="padding: 22px 52px; border-top: 1px solid #DDE4ED; background: #F4F7FB; display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap;">
+      <div style="font-size: 13px; color: #5A6B80;"><strong style="color: #1A2535; font-weight: 600;">Samuel David Rojas Monroy</strong> · Automatizaciones Fundación ROFÉ</div>
+      <div style="font-size: 13px; color: #5A6B80;">Julio 2026</div>
+    </div>
+
+  </div>
+</div>
+</body>
+</html>
